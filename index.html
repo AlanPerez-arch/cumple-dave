@@ -1,0 +1,2254 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🎂 Feliz Cumpleaños Dave</title>
+
+    <!-- FUENTES -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+
+    <style>
+        /* =====================================================
+           CONFIGURACIÓN GENERAL
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+
+            font-family: 'Montserrat', sans-serif;
+
+            background:
+                radial-gradient(circle at 20% 20%,
+                    rgba(255, 0, 128, .18),
+                    transparent 30%),
+                radial-gradient(circle at 80% 30%,
+                    rgba(0, 200, 255, .15),
+                    transparent 30%),
+                radial-gradient(circle at 50% 80%,
+                    rgba(130, 0, 255, .18),
+                    transparent 35%),
+                #05000d;
+
+            color: white;
+
+            overflow-x: hidden;
+
+        }
+
+
+        /* =====================================================
+           INTRO
+        ===================================================== */
+
+        #intro {
+
+            position: fixed;
+
+            inset: 0;
+
+            z-index: 9999;
+
+            background:
+                radial-gradient(circle,
+                    #1b0038,
+                    #05000d);
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+
+            transition: opacity 1s ease;
+
+        }
+
+
+        .intro-content {
+
+            width: 90%;
+            max-width: 700px;
+
+        }
+
+
+        .intro-small {
+
+            font-size: 1rem;
+
+            letter-spacing: 5px;
+
+            color: #ffd700;
+
+            margin-bottom: 25px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .intro-title {
+
+            font-family: 'Pacifico', cursive;
+
+            font-size: clamp(2.5rem,
+                    8vw,
+                    5rem);
+
+            color: white;
+
+            text-shadow:
+                0 0 10px #ff00cc,
+                0 0 30px #ff00cc,
+                0 0 60px #7200ff;
+
+        }
+
+
+        #countdown {
+
+            font-family: 'Bebas Neue', sans-serif;
+
+            font-size: clamp(6rem,
+                    20vw,
+                    12rem);
+
+            margin: 20px;
+
+            background:
+                linear-gradient(180deg,
+                    #ffffff,
+                    #ff4ecd,
+                    #7b2cff);
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+            animation: countdownPulse .8s infinite alternate;
+
+        }
+
+
+        @keyframes countdownPulse {
+
+            from {
+                transform: scale(.9);
+            }
+
+            to {
+                transform: scale(1.1);
+            }
+
+        }
+
+
+        .intro-button {
+
+            padding: 16px 35px;
+
+            border: none;
+
+            border-radius: 50px;
+
+            background:
+                linear-gradient(135deg,
+                    #ff0080,
+                    #7928ca);
+
+            color: white;
+
+            font-size: 1.1rem;
+
+            font-weight: 800;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 0 20px rgba(255, 0, 128, .6);
+
+            transition: .3s;
+
+        }
+
+
+        .intro-button:hover {
+
+            transform: scale(1.1);
+
+            box-shadow:
+                0 0 45px rgba(255, 0, 128, 1);
+
+        }
+
+
+        /* =====================================================
+           BOTÓN MÚSICA
+        ===================================================== */
+
+        .music-button {
+
+            position: fixed;
+
+            top: 20px;
+            left: 20px;
+
+            z-index: 1000;
+
+            padding: 12px 18px;
+
+            border: 1px solid rgba(255,
+                    255,
+                    255,
+                    .3);
+
+            border-radius: 30px;
+
+            background:
+                rgba(0, 0, 0, .4);
+
+            backdrop-filter: blur(10px);
+
+            color: white;
+
+            cursor: pointer;
+
+            font-weight: 600;
+
+            transition: .3s;
+
+        }
+
+
+        .music-button:hover {
+
+            transform: scale(1.05);
+
+            background:
+                rgba(255, 0, 128, .3);
+
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+
+            min-height: 100vh;
+
+            position: relative;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            padding: 30px;
+
+            overflow: hidden;
+
+        }
+
+
+        .hero-content {
+
+            position: relative;
+
+            z-index: 5;
+
+            animation: heroAppear 1.5s ease;
+
+        }
+
+
+        @keyframes heroAppear {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(50px) scale(.8);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0) scale(1);
+
+            }
+
+        }
+
+
+        .hero-small {
+
+            font-size: 1rem;
+
+            letter-spacing: 7px;
+
+            color: #ffd700;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .hero h1 {
+
+            font-family: 'Bebas Neue', sans-serif;
+
+            font-size:
+                clamp(5rem,
+                    15vw,
+                    13rem);
+
+            line-height: .8;
+
+            margin: 30px 0;
+
+            background:
+
+                linear-gradient(90deg,
+                    #ff4ecd,
+                    #ffd700,
+                    #00eaff,
+                    #72ff00,
+                    #ff4ecd);
+
+            background-size: 400%;
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+            animation:
+                gradientMove 6s linear infinite;
+
+            text-shadow: none;
+
+        }
+
+
+        @keyframes gradientMove {
+
+            0% {
+                background-position: 0%;
+            }
+
+            100% {
+                background-position: 400%;
+            }
+
+        }
+
+
+        .hero-name {
+
+            font-family: 'Pacifico', cursive;
+
+            font-size:
+                clamp(3rem,
+                    9vw,
+                    7rem);
+
+            color: #ffd700;
+
+            text-shadow:
+
+                0 0 10px #ffd700,
+                0 0 30px #ff7b00,
+                0 0 60px #ff0080;
+
+            animation:
+                floating 3s ease-in-out infinite;
+
+        }
+
+
+        @keyframes floating {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-15px);
+
+            }
+
+        }
+
+
+        /* =====================================================
+           PASTEL
+        ===================================================== */
+
+        .cake {
+
+            position: relative;
+
+            width: 260px;
+
+            height: 170px;
+
+            margin: 70px auto 0;
+
+        }
+
+
+        .cake-bottom {
+
+            position: absolute;
+
+            bottom: 0;
+
+            width: 260px;
+
+            height: 100px;
+
+            border-radius:
+                20px 20px 35px 35px;
+
+            background:
+                linear-gradient(180deg,
+                    #6d2518,
+                    #2d0b08);
+
+            box-shadow:
+                0 15px 30px rgba(0,
+                    0,
+                    0,
+                    .5);
+
+        }
+
+
+        .cake-top {
+
+            position: absolute;
+
+            top: 35px;
+
+            left: 15px;
+
+            width: 230px;
+
+            height: 55px;
+
+            border-radius: 50%;
+
+            background:
+                #3d100c;
+
+            border: 5px solid #ffb37a;
+
+        }
+
+
+        .cream {
+
+            position: absolute;
+
+            top: 65px;
+
+            left: 15px;
+
+            width: 230px;
+
+            height: 30px;
+
+            background: #fff;
+
+            border-radius: 50%;
+
+        }
+
+
+        .candle {
+
+            position: absolute;
+
+            bottom: 110px;
+
+            width: 12px;
+
+            height: 55px;
+
+            background:
+                repeating-linear-gradient(45deg,
+                    #ff4ecd 0 8px,
+                    #fff 8px 16px);
+
+            border-radius: 5px;
+
+        }
+
+
+        .candle:nth-child(1) {
+            left: 55px;
+        }
+
+        .candle:nth-child(2) {
+            left: 85px;
+        }
+
+        .candle:nth-child(3) {
+            left: 115px;
+        }
+
+        .candle:nth-child(4) {
+            left: 145px;
+        }
+
+        .candle:nth-child(5) {
+            left: 175px;
+        }
+
+
+        .flame {
+
+            position: absolute;
+
+            width: 15px;
+
+            height: 25px;
+
+            top: -25px;
+
+            left: -1px;
+
+            background:
+                radial-gradient(ellipse,
+                    #fff 10%,
+                    #ffd700 40%,
+                    #ff6600 70%);
+
+            border-radius:
+                50% 50% 50% 50%;
+
+            animation:
+                flame .3s infinite alternate;
+
+        }
+
+
+        @keyframes flame {
+
+            from {
+
+                transform:
+                    scale(.8) rotate(-5deg);
+
+            }
+
+            to {
+
+                transform:
+                    scale(1.1) rotate(5deg);
+
+            }
+
+        }
+
+
+        /* =====================================================
+           SECCIONES
+        ===================================================== */
+
+        section {
+
+            position: relative;
+
+            z-index: 2;
+
+        }
+
+
+        /* =====================================================
+           MENSAJE
+        ===================================================== */
+
+        .message-section {
+
+            padding:
+                120px 20px;
+
+            display: flex;
+
+            justify-content: center;
+
+        }
+
+
+        .message-card {
+
+            width: 100%;
+
+            max-width: 1000px;
+
+            padding:
+                70px 60px;
+
+            border-radius: 35px;
+
+            background:
+                rgba(255,
+                    255,
+                    255,
+                    .06);
+
+            border:
+                1px solid rgba(255,
+                    255,
+                    255,
+                    .2);
+
+            backdrop-filter:
+                blur(20px);
+
+            box-shadow:
+
+                0 0 60px rgba(255,
+                    0,
+                    200,
+                    .15);
+
+            text-align: center;
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+
+        .message-card::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 250px;
+
+            height: 250px;
+
+            background: #ff0080;
+
+            filter: blur(120px);
+
+            opacity: .25;
+
+            top: -100px;
+
+            left: -100px;
+
+        }
+
+
+        .message-title {
+
+            font-family: 'Pacifico', cursive;
+
+            font-size:
+                clamp(2.5rem,
+                    6vw,
+                    4.5rem);
+
+            color: #ffd700;
+
+            margin-bottom: 35px;
+
+        }
+
+
+        .message {
+
+            font-family:
+                'Montserrat',
+                sans-serif;
+
+            font-size:
+                clamp(1.1rem,
+                    2vw,
+                    1.5rem);
+
+            line-height: 2;
+
+            color: #eee;
+
+        }
+
+
+        .highlight {
+
+            color: #ff5ccf;
+
+            font-weight: 800;
+
+        }
+
+
+        /* =====================================================
+           GALERÍA
+        ===================================================== */
+
+        .gallery-section {
+
+            padding:
+                120px 20px;
+
+            text-align: center;
+
+        }
+
+
+        .section-title {
+
+            font-family: 'Pacifico', cursive;
+
+            font-size:
+                clamp(2.8rem,
+                    7vw,
+                    5rem);
+
+            color: white;
+
+            text-shadow:
+                0 0 15px #7b2cff,
+                0 0 30px #ff00cc;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .section-subtitle {
+
+            color: #ffd700;
+
+            font-size: 1.1rem;
+
+            margin-bottom: 60px;
+
+        }
+
+
+        .gallery {
+
+            max-width: 1200px;
+
+            margin: auto;
+
+            position: relative;
+
+            min-height: 500px;
+
+        }
+
+
+        .photo {
+
+            display: none;
+
+            animation:
+                photoAppear .7s ease;
+
+        }
+
+
+        .photo.active {
+
+            display: block;
+
+        }
+
+
+        @keyframes photoAppear {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    scale(.85) rotate(-3deg);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    scale(1) rotate(0);
+
+            }
+
+        }
+
+
+        .photo-frame {
+
+            max-width: 850px;
+
+            height: 500px;
+
+            margin: auto;
+
+            padding: 12px;
+
+            background: white;
+
+            box-shadow:
+                0 20px 60px rgba(0, 0, 0, .6);
+
+            transform:
+                rotate(-1deg);
+
+            transition: .5s;
+
+        }
+
+
+        .photo-frame:hover {
+
+            transform:
+                rotate(0deg) scale(1.02);
+
+        }
+
+
+        .photo-frame img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+            display: block;
+
+        }
+
+
+        .photo-number {
+
+            margin-top: 25px;
+
+            font-size: 1.2rem;
+
+            color: #ffd700;
+
+            font-weight: 800;
+
+        }
+
+
+        /* =====================================================
+           BOTONES GALERÍA
+        ===================================================== */
+
+        .gallery-controls {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 30px;
+
+            margin-top: 35px;
+
+        }
+
+
+        .gallery-button {
+
+            width: 60px;
+
+            height: 60px;
+
+            border-radius: 50%;
+
+            border: 2px solid #fff;
+
+            background:
+                rgba(255,
+                    0,
+                    128,
+                    .2);
+
+            color: white;
+
+            font-size: 1.5rem;
+
+            cursor: pointer;
+
+            transition: .3s;
+
+        }
+
+
+        .gallery-button:hover {
+
+            transform: scale(1.15);
+
+            background:
+                #ff0080;
+
+            box-shadow:
+                0 0 25px #ff0080;
+
+        }
+
+
+        /* =====================================================
+           DOTS
+        ===================================================== */
+
+        .dots {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 10px;
+
+            margin-top: 25px;
+
+        }
+
+
+        .dot {
+
+            width: 12px;
+
+            height: 12px;
+
+            border-radius: 50%;
+
+            background: #555;
+
+            cursor: pointer;
+
+            transition: .3s;
+
+        }
+
+
+        .dot.active {
+
+            background: #ff4ecd;
+
+            box-shadow:
+                0 0 15px #ff4ecd;
+
+            transform: scale(1.3);
+
+        }
+
+
+        /* =====================================================
+           FINAL
+        ===================================================== */
+
+        .final-section {
+
+            min-height: 80vh;
+
+            padding: 100px 20px;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            text-align: center;
+
+        }
+
+
+        .final-content {
+
+            max-width: 1000px;
+
+        }
+
+
+        .final-text {
+
+            font-family:
+                'Pacifico',
+                cursive;
+
+            font-size:
+                clamp(2.5rem,
+                    7vw,
+                    6rem);
+
+            line-height: 1.4;
+
+            color: #ffd700;
+
+            text-shadow:
+                0 0 15px #ff9d00,
+                0 0 40px #ff0080;
+
+        }
+
+
+        .final-text span {
+
+            color: #5dff7a;
+
+        }
+
+
+        .final-message {
+
+            margin-top: 50px;
+
+            padding: 20px 35px;
+
+            display: inline-block;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(90deg,
+                    #491080,
+                    #9b218f);
+
+            font-size: 1.1rem;
+
+            box-shadow:
+                0 0 30px rgba(255,
+                    0,
+                    200,
+                    .4);
+
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+
+            text-align: center;
+
+            padding: 40px;
+
+            color:
+                rgba(255,
+                    255,
+                    255,
+                    .5);
+
+        }
+
+
+        /* =====================================================
+           CONFETI
+        ===================================================== */
+
+        .confetti {
+
+            position: fixed;
+
+            top: -20px;
+
+            width: 10px;
+
+            height: 15px;
+
+            z-index: 5000;
+
+            pointer-events: none;
+
+            animation:
+                confettiFall linear forwards;
+
+        }
+
+
+        @keyframes confettiFall {
+
+            to {
+
+                transform:
+                    translateY(110vh) rotate(720deg);
+
+            }
+
+        }
+
+
+        /* =====================================================
+           GLOBOS
+        ===================================================== */
+
+        .balloon {
+
+            position: fixed;
+
+            bottom: -150px;
+
+            width: 55px;
+
+            height: 70px;
+
+            border-radius:
+                50% 50% 45% 45%;
+
+            z-index: 1;
+
+            pointer-events: none;
+
+            animation:
+                balloonUp linear forwards;
+
+        }
+
+
+        .balloon::after {
+
+            content: "";
+
+            position: absolute;
+
+            top: 68px;
+
+            left: 50%;
+
+            width: 2px;
+
+            height: 130px;
+
+            background:
+                rgba(255,
+                    255,
+                    255,
+                    .4);
+
+        }
+
+
+        @keyframes balloonUp {
+
+            to {
+
+                transform:
+                    translateY(-120vh) rotate(20deg);
+
+            }
+
+        }
+
+
+        /* =====================================================
+           ESTRELLAS
+        ===================================================== */
+
+        .star {
+
+            position: fixed;
+
+            width: 3px;
+
+            height: 3px;
+
+            border-radius: 50%;
+
+            background: white;
+
+            pointer-events: none;
+
+            z-index: 0;
+
+            animation:
+                starTwinkle 2s infinite alternate;
+
+        }
+
+
+        @keyframes starTwinkle {
+
+            from {
+
+                opacity: .1;
+
+                transform:
+                    scale(.5);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    scale(1.5);
+
+            }
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media(max-width: 700px) {
+
+            .hero h1 {
+
+                font-size:
+                    clamp(4rem,
+                        20vw,
+                        7rem);
+
+            }
+
+
+            .cake {
+
+                transform:
+                    scale(.75);
+
+                margin-top: 30px;
+
+            }
+
+
+            .message-card {
+
+                padding:
+                    45px 25px;
+
+            }
+
+
+            .photo-frame {
+
+                height: 350px;
+
+            }
+
+
+            .music-button {
+
+                font-size: .8rem;
+
+                padding:
+                    10px 13px;
+
+            }
+
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+     INTRO
+===================================================== -->
+
+    <div id="intro">
+
+        <div class="intro-content">
+
+            <div class="intro-small">
+                🎉 Una sorpresa especial 🎉
+            </div>
+
+            <div class="intro-title">
+                ¡Algo increíble está por comenzar!
+            </div>
+
+            <div id="countdown">
+                3
+            </div>
+
+            <button class="intro-button" onclick="startExperience()">
+                ✨ ¡Vamos!
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+     MÚSICA
+===================================================== -->
+
+    <button class="music-button" onclick="toggleMusic()" id="musicButton">
+        🎵 Música: OFF
+    </button>
+
+
+    <audio id="music" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- =====================================================
+     HERO
+===================================================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="hero-small">
+                🎉 Hoy es un día especial 🎉
+            </div>
+
+            <h1>
+                ¡FELIZ<br>
+                CUMPLEAÑOS!
+            </h1>
+
+            <div class="hero-name">
+                Dave!
+            </div>
+
+
+            <!-- PASTEL -->
+
+            <div class="cake">
+
+                <div class="cake-top"></div>
+
+                <div class="cream"></div>
+
+                <div class="cake-bottom"></div>
+
+
+                <div class="candle">
+
+                    <div class="flame"></div>
+
+                </div>
+
+                <div class="candle">
+
+                    <div class="flame"></div>
+
+                </div>
+
+                <div class="candle">
+
+                    <div class="flame"></div>
+
+                </div>
+
+                <div class="candle">
+
+                    <div class="flame"></div>
+
+                </div>
+
+                <div class="candle">
+
+                    <div class="flame"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+     MENSAJE
+===================================================== -->
+
+    <section class="message-section">
+
+        <div class="message-card">
+
+            <div class="message-title">
+                Para una gran persona ❤️
+            </div>
+
+
+            <div class="message">
+
+                <span class="highlight">
+                    Feliz cumpleaños Dave
+                </span>,
+
+                eres una gran persona y excelente jefe,
+
+                gracias por el apoyo que nos brindas a todos
+
+                y espero que te la pases
+
+                <span class="highlight">
+                    muy bien
+                </span>.
+
+                <br><br>
+
+                🎂 Que este nuevo año venga lleno de
+
+                <span class="highlight">
+                    éxitos
+                </span>,
+
+                buenos momentos,
+
+                alegría y muchas razones para sonreír.
+
+                <br><br>
+
+                ❤️ ¡Disfruta muchísimo tu día!
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+     GALERÍA
+===================================================== -->
+
+    <section class="gallery-section">
+
+        <h2 class="section-title">
+            Momentos que nos inspiran 📸
+        </h2>
+
+        <p class="section-subtitle">
+            Gracias por cada recuerdo y enseñanza ⭐
+        </p>
+
+
+        <div class="gallery">
+
+
+            <div class="photo active">
+
+                <div class="photo-frame">
+
+                    <img src="fotos/foto1.jpg" alt="Momento 1">
+
+                </div>
+
+                <div class="photo-number">
+                    📸 Momento 1
+                </div>
+
+            </div>
+
+
+            <div class="photo">
+
+                <div class="photo-frame">
+
+                    <img src="fotos/foto2.jpg" alt="Momento 2">
+
+                </div>
+
+                <div class="photo-number">
+                    📸 Momento 2
+                </div>
+
+            </div>
+
+
+            <div class="photo">
+
+                <div class="photo-frame">
+
+                    <img src="fotos/foto3.jpg" alt="Momento 3">
+
+                </div>
+
+                <div class="photo-number">
+                    📸 Momento 3
+                </div>
+
+            </div>
+
+
+            <div class="photo">
+
+                <div class="photo-frame">
+
+                    <img src="fotos/foto4.jpg" alt="Momento 4">
+
+                </div>
+
+                <div class="photo-number">
+                    📸 Momento 4
+                </div>
+
+            </div>
+
+
+            <div class="photo">
+
+                <div class="photo-frame">
+
+                    <img src="fotos/foto5.jpg" alt="Momento 5">
+
+                </div>
+
+                <div class="photo-number">
+                    📸 Momento 5
+                </div>
+
+            </div>
+
+
+            <div class="photo">
+
+                <div class="photo-frame">
+
+                    <img src="fotos/foto6.jpg" alt="Momento 6">
+
+                </div>
+
+                <div class="photo-number">
+                    📸 Momento 6
+                </div>
+
+            </div>
+
+
+            <div class="photo">
+
+                <div class="photo-frame">
+
+                    <img src="fotos/foto7.jpg" alt="Momento 7">
+
+                </div>
+
+                <div class="photo-number">
+                    📸 Momento 7
+                </div>
+
+            </div>
+
+            <div class="photo">
+
+                <div class="photo-frame">
+
+                    <img src="fotos/foto8.jpg" alt="Momento 8">
+
+                </div>
+
+                <div class="photo-number">
+                    📸 Momento 8
+                </div>
+
+            </div>
+
+            <div class="photo">
+
+                <div class="photo-frame">
+
+                    <img src="fotos/foto9.jpg" alt="Momento 9">
+
+                </div>
+
+                <div class="photo-number">
+                    📸 Momento 9
+                </div>
+
+            </div>
+
+            <div class="photo">
+
+                <div class="photo-frame">
+
+                    <img src="fotos/foto10.jpg" alt="Momento 10">
+
+                </div>
+
+                <div class="photo-number">
+                    📸 Momento 10
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- CONTROLES -->
+
+        <div class="gallery-controls">
+
+            <button class="gallery-button" onclick="previousPhoto()">
+                ❮
+            </button>
+
+
+            <button class="gallery-button" onclick="nextPhoto()">
+                ❯
+            </button>
+
+        </div>
+
+
+        <!-- INDICADORES -->
+
+        <div class="dots" id="dots"></div>
+
+    </section>
+
+
+    <!-- =====================================================
+     FINAL
+===================================================== -->
+
+    <section class="final-section">
+
+        <div class="final-content">
+
+            <div class="final-text">
+
+                ¡Que este nuevo año de vida
+
+                venga lleno de
+
+                <span>éxitos</span>,
+
+                alegría,
+
+                salud
+
+                y momentos inolvidables!
+
+                <br><br>
+
+                ¡Feliz cumpleaños, Dave! 🎂
+
+            </div>
+
+
+            <div class="final-message">
+
+                Gracias por ser un líder increíble
+
+                y un gran amigo ❤️
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+     FOOTER
+===================================================== -->
+
+    <footer>
+
+        Hecho con ❤️ para Dave
+
+    </footer>
+
+
+
+    <script>
+
+
+        /* =====================================================
+           INTRO / CUENTA REGRESIVA
+        ===================================================== */
+
+        let countdown = 3;
+
+        const countdownElement =
+            document.getElementById("countdown");
+
+        const intro =
+            document.getElementById("intro");
+
+
+        const countdownInterval =
+            setInterval(() => {
+
+                countdown--;
+
+                if (countdown > 0) {
+
+                    countdownElement.textContent =
+                        countdown;
+
+                }
+
+                else {
+
+                    countdownElement.textContent =
+                        "🎉";
+
+                    clearInterval(
+                        countdownInterval
+                    );
+
+                }
+
+            }, 1000);
+
+
+
+        function startExperience() {
+
+            intro.style.opacity = "0";
+
+            setTimeout(() => {
+
+                intro.style.display = "none";
+
+            }, 1000);
+
+
+            /* Iniciar efectos */
+
+            startConfetti();
+
+            createBalloons();
+
+        }
+
+
+
+        /* =====================================================
+           MÚSICA
+        ===================================================== */
+
+        const music =
+            document.getElementById("music");
+
+        const musicButton =
+            document.getElementById("musicButton");
+
+
+        let musicPlaying = false;
+
+
+        function toggleMusic() {
+
+            if (!musicPlaying) {
+
+                music.play()
+                    .then(() => {
+
+                        musicPlaying = true;
+
+                        musicButton.textContent =
+                            "🎵 Música: ON";
+
+                    })
+                    .catch(() => {
+
+                        alert(
+                            "Coloca un archivo llamado musica.mp3 junto a index.html"
+                        );
+
+                    });
+
+            }
+
+            else {
+
+                music.pause();
+
+                musicPlaying = false;
+
+                musicButton.textContent =
+                    "🎵 Música: OFF";
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           CONFETI
+        ===================================================== */
+
+        function createConfetti() {
+
+            const confetti =
+                document.createElement("div");
+
+            confetti.className =
+                "confetti";
+
+
+            const colors = [
+
+                "#ff0080",
+                "#ffd700",
+                "#00eaff",
+                "#7b2cff",
+                "#72ff00",
+                "#ff6600"
+
+            ];
+
+
+            confetti.style.background =
+                colors[
+                Math.floor(
+                    Math.random()
+                    * colors.length
+                )
+                ];
+
+
+            confetti.style.left =
+                Math.random() * 100 + "vw";
+
+
+            confetti.style.animationDuration =
+                (Math.random() * 3 + 3)
+                + "s";
+
+
+            confetti.style.transform =
+                `rotate(
+            ${Math.random() * 360}deg
+        )`;
+
+
+            document.body.appendChild(
+                confetti
+            );
+
+
+            setTimeout(() => {
+
+                confetti.remove();
+
+            }, 7000);
+
+        }
+
+
+
+        function startConfetti() {
+
+            setInterval(
+                createConfetti,
+                180
+            );
+
+
+            /* Explosión inicial */
+
+            for (
+                let i = 0;
+                i < 100;
+                i++
+            ) {
+
+                setTimeout(
+                    createConfetti,
+                    i * 15
+                );
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           GLOBOS
+        ===================================================== */
+
+        function createBalloon() {
+
+            const balloon =
+                document.createElement("div");
+
+            balloon.className =
+                "balloon";
+
+
+            const colors = [
+
+                "#ff0080",
+                "#7b2cff",
+                "#00eaff",
+                "#ffd700",
+                "#ff6600"
+
+            ];
+
+
+            balloon.style.background =
+                colors[
+                Math.floor(
+                    Math.random()
+                    * colors.length
+                )
+                ];
+
+
+            balloon.style.left =
+                Math.random() * 100 + "vw";
+
+
+            balloon.style.animationDuration =
+                (Math.random() * 6 + 7)
+                + "s";
+
+
+            document.body.appendChild(
+                balloon
+            );
+
+
+            setTimeout(() => {
+
+                balloon.remove();
+
+            }, 15000);
+
+        }
+
+
+
+        function createBalloons() {
+
+            setInterval(
+                createBalloon,
+                1800
+            );
+
+
+            for (
+                let i = 0;
+                i < 10;
+                i++
+            ) {
+
+                setTimeout(
+                    createBalloon,
+                    i * 200
+                );
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           ESTRELLAS
+        ===================================================== */
+
+        function createStars() {
+
+            for (
+                let i = 0;
+                i < 120;
+                i++
+            ) {
+
+                const star =
+                    document.createElement("div");
+
+                star.className =
+                    "star";
+
+
+                star.style.left =
+                    Math.random() * 100 + "vw";
+
+
+                star.style.top =
+                    Math.random() * 100 + "vh";
+
+
+                star.style.animationDelay =
+                    Math.random() * 3 + "s";
+
+
+                document.body.appendChild(
+                    star
+                );
+
+            }
+
+        }
+
+
+        createStars();
+
+
+
+        /* =====================================================
+           GALERÍA
+        ===================================================== */
+
+        const photos =
+            document.querySelectorAll(".photo");
+
+        const dotsContainer =
+            document.getElementById("dots");
+
+
+        let currentPhoto = 0;
+
+
+
+        /* Crear indicadores */
+
+        photos.forEach(
+            (_, index) => {
+
+                const dot =
+                    document.createElement("div");
+
+                dot.className =
+                    "dot";
+
+                if (index === 0) {
+
+                    dot.classList.add(
+                        "active"
+                    );
+
+                }
+
+
+                dot.onclick = () => {
+
+                    showPhoto(index);
+
+                };
+
+
+                dotsContainer.appendChild(
+                    dot
+                );
+
+            }
+        );
+
+
+
+        const dots =
+            document.querySelectorAll(".dot");
+
+
+
+        function showPhoto(index) {
+
+            photos.forEach(
+                photo => {
+
+                    photo.classList.remove(
+                        "active"
+                    );
+
+                }
+            );
+
+
+            dots.forEach(
+                dot => {
+
+                    dot.classList.remove(
+                        "active"
+                    );
+
+                }
+            );
+
+
+            photos[index].classList.add(
+                "active"
+            );
+
+
+            dots[index].classList.add(
+                "active"
+            );
+
+
+            currentPhoto = index;
+
+        }
+
+
+
+        /* Siguiente */
+
+        function nextPhoto() {
+
+            currentPhoto++;
+
+            if (
+                currentPhoto >=
+                photos.length
+            ) {
+
+                currentPhoto = 0;
+
+            }
+
+
+            showPhoto(
+                currentPhoto
+            );
+
+        }
+
+
+
+        /* Anterior */
+
+        function previousPhoto() {
+
+            currentPhoto--;
+
+            if (
+                currentPhoto < 0
+            ) {
+
+                currentPhoto =
+                    photos.length - 1;
+
+            }
+
+
+            showPhoto(
+                currentPhoto
+            );
+
+        }
+
+
+
+        /* =====================================================
+           CAMBIO AUTOMÁTICO DE FOTOS
+        ===================================================== */
+
+        setInterval(
+            nextPhoto,
+            5000
+        );
+
+
+        /* =====================================================
+           SWIPE PARA CELULAR
+        ===================================================== */
+
+        let touchStartX = 0;
+
+        let touchEndX = 0;
+
+
+        document
+            .querySelector(".gallery")
+            .addEventListener(
+                "touchstart",
+                event => {
+
+                    touchStartX =
+                        event.changedTouches[0]
+                            .screenX;
+
+                }
+            );
+
+
+        document
+            .querySelector(".gallery")
+            .addEventListener(
+                "touchend",
+                event => {
+
+                    touchEndX =
+                        event.changedTouches[0]
+                            .screenX;
+
+
+                    if (
+                        touchEndX <
+                        touchStartX - 50
+                    ) {
+
+                        nextPhoto();
+
+                    }
+
+
+                    if (
+                        touchEndX >
+                        touchStartX + 50
+                    ) {
+
+                        previousPhoto();
+
+                    }
+
+                }
+            );
+
+
+    </script>
+
+
+</body>
+
+</html>
